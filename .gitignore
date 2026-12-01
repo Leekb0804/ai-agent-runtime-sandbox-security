@@ -21,3 +21,4 @@ src/test_exec_identity_asan
 # 로컬 전용 설정
 .claude/settings.local.json
 CLAUDE.local.md
+PORTFOLIO_EVIDENCE.md
